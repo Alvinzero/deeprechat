@@ -18,6 +18,16 @@ DeepRechat 是基于 DeepSeek 官方网页版交互和公开 Chat Demo 进行二
 
 ![历史中心](docs/screenshots/history-center.png)
 
+### 深度思考与联网搜索
+
+下面的实拍图展示了二次开发版本中的深度思考过程、联网搜索结果、新闻汇总和引用来源面板。
+
+![深度思考与联网搜索](docs/screenshots/web-search-thinking.png)
+
+![新闻汇总](docs/screenshots/news-summary.png)
+
+![引用来源面板](docs/screenshots/citation-sources-panel.png)
+
 ## 功能
 
 - 流式 AI 对话，支持编辑、重新生成、停止生成和消息分支。
