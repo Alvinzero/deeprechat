@@ -1,10 +1,10 @@
 # DeepRechat 深续
 
-DeepRechat 是一个独立的中文 AI 聊天工作台，提供普通对话、角色卡、对话历史导入和多模型接入。它与 DeepSeek 无隶属或官方合作关系。
+DeepRechat 是基于 DeepSeek 官方网页版交互和公开 Chat Demo 进行二次开发的中文 AI 聊天工作台。在保留熟悉的对话体验基础上，项目加入了角色卡、角色陪伴、对话历史导入和多模型接入等改版功能。
 
 ## 界面截图
 
-以下截图取自 DeepRechat 线上网站的真实界面，使用空白演示账号拍摄，不含个人对话内容。
+以下截图取自 DeepRechat 二次开发版本的线上真实界面，使用空白演示账号拍摄，不含个人对话内容。
 
 ### 聊天工作台
 
@@ -54,6 +54,11 @@ npm start
 
 应用支持导入 DeepSeek 提供的聊天历史归档。`public/example-deepseek-v3.zip` 是用于开发验证的合成示例。
 
-## 许可证
+## 项目来源与许可证
 
-项目主体采用 MIT 许可证，见 [LICENSE](LICENSE)。`shared/archive/` 中复用的 DeepSeek Chat Demo 归档代码保留其 MIT 许可证与版权说明，见 [LICENSE-deepseek-demo](LICENSE-deepseek-demo) 和 [shared/archive/LICENSE](shared/archive/LICENSE)。
+本项目的交互参考和部分归档能力来自 DeepSeek 官方公开的 Chat Demo，并在此基础上进行二次开发和改版。相关来源如下。
+
+- DeepSeek Chat Demo 在线页面：<https://cdn.deepseek.com/chat-demo>
+- DeepSeek Chat Demo 公开源码：<https://github.com/deepseek-ai/chat-demo>
+
+项目主体采用 MIT 许可证，见 [LICENSE](LICENSE)。`shared/archive/` 中复用的 DeepSeek Chat Demo 归档代码保留其原有 MIT 许可证与版权说明，见 [LICENSE-deepseek-demo](LICENSE-deepseek-demo) 和 [shared/archive/LICENSE](shared/archive/LICENSE)。
